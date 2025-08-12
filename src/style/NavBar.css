@@ -1,0 +1,52 @@
+*{
+    margin: 0;
+    padding: 0;
+
+}
+.main {
+    height: 60px;
+    width: 100%;
+    display: flex;
+    background-color:white;
+    color: rgb(11, 45, 170);
+    border: 2px solid black;
+    border: 10px;
+    box-shadow: 0 4px 6px rgba(17, 6, 6, 0.1);
+    position: fixed;
+    z-index: 1000;
+    
+
+}
+.main a {
+    display: flex;
+    justify-content:end;
+    align-items: center;
+    text-decoration: none;
+    padding-right: 20px;
+    font-size: 15px;
+    font-weight: 200;
+    color: rgb(24, 7, 208);
+    opacity: 0.60;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.main :hover {
+    color: black;
+    
+}
+.nav {
+    display: contents;
+    justify-content: end;
+    align-items: center;
+}
+ .main img {
+    width: 250px;
+    margin-left: 200px;
+    opacity: 1;
+ }
+
+ .logo {
+    margin-right: 450px;
+    display: inline;
+    justify-content: start;
+    align-items: center;
+ }

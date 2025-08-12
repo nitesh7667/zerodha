@@ -1,0 +1,27 @@
+#supportMain {
+    background-color:#4184d3;
+    height: 70vh;
+    width: 100%;
+}
+
+#aMain {
+    padding-top: 100px;
+    display: flex;
+    justify-content: space-between;
+    background-color: transparent !important;
+}
+
+#leftContant {
+    background-color: transparent !important;
+}
+
+#input {
+    background-color: transparent !important;
+}
+
+#leftLast {
+    display: flex;
+    background-color: transparent !important;
+    gap: 15px;
+}
+
